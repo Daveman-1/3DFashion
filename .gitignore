@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.data/
+apps/web/public/models/custom/
+dist/
+out/
+.env
+.env*.local
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

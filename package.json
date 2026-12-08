@@ -1,0 +1,17 @@
+{
+  "name": "atelier3d-virtual-fashion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Realistic 3D Virtual Fashion Marketplace — Monorepo",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@atelier3d/web",
+    "build": "npm run build --workspace=@atelier3d/web",
+    "start": "npm run start --workspace=@atelier3d/web",
+    "lint": "npm run lint --workspace=@atelier3d/web",
+    "typecheck": "npm run typecheck --workspace=@atelier3d/shared && npm run typecheck --workspace=@atelier3d/web"
+  }
+}
